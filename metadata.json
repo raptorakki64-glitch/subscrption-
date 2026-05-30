@@ -1,0 +1,6 @@
+{
+  "name": "AK Farming Elite Reserve",
+  "description": "An exclusive private farm membership platform offering certified organic produce, real-time farm CCTV verification, and premium weekly curated harvests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

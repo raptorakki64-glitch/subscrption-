@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-deep: #1F4D3A;
+  --color-brand-olive: #6D8B5A;
+  --color-brand-cream: #F7F2E8;
+  --color-brand-brown: #7A5C3E;
+  --color-brand-gold: #D9A441;
+  --color-brand-charcoal: #1F1F1F;
+  --color-brand-white: #FFFDF8;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Custom global scrollbar and focus states for elite feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F2E8;
+}
+::-webkit-scrollbar-thumb {
+  background: #6D8B5A;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1F4D3A;
+}
+
+body {
+  background-color: #F7F2E8;
+  color: #1F1F1F;
+  font-family: var(--font-sans);
+}
+
+/* High-end ambient details */
+.premium-glow-plus {
+  box-shadow: 0 0 25px -5px rgba(109, 139, 90, 0.15);
+}
+.premium-glow-pro {
+  box-shadow: 0 0 30px -5px rgba(217, 164, 65, 0.2);
+}
+.premium-glow-max {
+  box-shadow: 0 0 40px -5px rgba(31, 77, 58, 0.25);
+}
+
